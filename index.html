@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToolBox – All your tools. One place.</title>
+<meta name="description" content="12 kostenlose Online-Tools ohne Anmeldung.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="#">🧰 ToolBox</a></header>
+<main>
+ <section id="home">
+  <h1>All your tools. <span>One place.</span></h1>
+  <p>12 kostenlose Werkzeuge, ohne Anmeldung.</p>
+  <input id="search" type="search" placeholder="Tool suchen …" aria-label="Tool suchen">
+  <nav id="cats"></nav>
+  <h2 id="heading">Beliebte Tools</h2><div id="popular" class="grid"></div>
+  <h2>Alle Tools</h2><div id="all" class="grid"></div>
+ </section>
+ <section id="tool" hidden></section>
+</main>
+<footer>Deine Eingaben bleiben in deinem Browser.</footer>
+<script src="tools.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

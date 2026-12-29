@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#0b0b17 radial-gradient(circle at 20% 0,#2a1a5e 0,transparent 45%),radial-gradient(circle at 90% 10%,#0f2f6b 0,transparent 40%);background-repeat:no-repeat;color:#eef;font:16px/1.5 system-ui,sans-serif}
+header,main,footer{max-width:1000px;margin:auto;padding:16px}
+header a{color:#fff;font-weight:800;font-size:1.3rem;text-decoration:none}
+h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.1;text-align:center;margin:32px 0 8px}
+h1 span{background:linear-gradient(90deg,#a78bfa,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent}
+#home>p,footer{text-align:center;color:#aab}
+input,select,textarea,button{font:inherit;color:#fff;background:#17172b;border:1px solid #34345a;border-radius:12px;padding:12px;max-width:100%}
+input:not([type=checkbox]):not([type=color]),textarea,select{width:100%;margin:6px 0}
+textarea{min-height:150px}
+button{cursor:pointer;background:linear-gradient(90deg,#7c3aed,#2563eb);border:0;margin:4px 4px 4px 0;transition:transform .15s,filter .15s}
+button:hover{filter:brightness(1.2);transform:translateY(-2px)}
+#cats{text-align:center}#cats button{background:#17172b}#cats button.on{background:#7c3aed}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.card,.panel{background:#ffffff0d;border:1px solid #ffffff1a;border-radius:18px;padding:20px}
+.card{color:inherit;text-decoration:none;transition:.2s;animation:up .4s both}
+.card:hover{transform:translateY(-5px);border-color:#8b5cf6;box-shadow:0 10px 30px #7c3aed44}
+.card b{display:block;margin-top:8px}.card small{color:#aab}.card i{font-size:2rem;font-style:normal}
+.out{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1.2rem;background:#0006;border-radius:12px;padding:14px;margin:10px 0;min-height:52px}
+ul{list-style:none;padding:0}li{display:flex;gap:10px;align-items:center;margin:6px 0}li span{flex:1;overflow-wrap:anywhere}li.done span{text-decoration:line-through;opacity:.5}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.keys button{margin:0}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
